@@ -1,0 +1,26 @@
+.navbar {
+    background: #6666669d;
+    padding: 10px;
+    color: black;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    margin-inline: auto;
+  }
+  .active-link{
+    font-weight: bold;
+    color: red;
+  }
+  .nav-links li a {
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .nav-links li a:hover {
+    color: #ffcc00;
+  }
+  

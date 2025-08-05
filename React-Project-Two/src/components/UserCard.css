@@ -1,0 +1,16 @@
+#user-img{
+    width:100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.user-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid black;
+    margin-block: 25px;
+    padding:10px;
+    gap:15px;
+}

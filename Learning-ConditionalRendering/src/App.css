@@ -1,0 +1,22 @@
+.custom-button {
+  background-color: #2563eb; /* Blue */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.custom-button:hover {
+  background-color: #1e40af; /* Darker blue */
+  transform: scale(1.05);
+}
+
+.custom-button:active {
+  background-color: #1c3a99;
+  transform: scale(0.98);
+}
